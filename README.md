@@ -4,5 +4,5 @@
 
 <p align="center">
   <a href="https://github.com/sgly33/RockCoder">RockCoder</a> &nbsp;·&nbsp;
-  <a href="https://github.com/sgly33/LinkHub">LinkHub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/sgly33/LinkHub">LinkHub</a>
 </p>
